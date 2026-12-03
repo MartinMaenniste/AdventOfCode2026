@@ -6,6 +6,13 @@ void populateVectorFromFile(std::vector<std::string>&, const char*);
 int partOne(std::vector<std::string>&);
 int partTwo(std::vector<std::string>&);
 
+/*
+ * Puzzle input has '#' character for trees and '.' for empty space
+ * Program needs to find how many trees are arranged in a square pattern
+ * Part one looks at grid-aligned squares
+ * Part two looks for all types of squares
+ * */
+
 int main()
 {
 	std::vector<std::string> trees;
